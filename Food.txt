@@ -1,0 +1,2 @@
+Food name: pizza
+food price: 299
