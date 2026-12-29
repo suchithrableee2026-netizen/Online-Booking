@@ -1,6 +1,6 @@
 online booking app
 
 Hotel name: elements
-hotel location:
+hotel location: dvg
 
 
