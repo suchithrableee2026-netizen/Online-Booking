@@ -2,4 +2,3 @@ online booking app
 
 Hotel name: elements
 hotel location:Dvg
-
