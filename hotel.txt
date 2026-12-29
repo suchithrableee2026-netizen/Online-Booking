@@ -1,5 +1,5 @@
 online booking app
 
 Hotel name: elements
-hotel location: bangalore
+hotel location:
 
