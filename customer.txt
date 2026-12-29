@@ -1,5 +1,8 @@
 Customer Name : Generic Name
+City : Bangalore
+This is the modified file, please review and merge
 
-City :Hassan
+this is the new modified file for the third time 
+the code has no errors
 
-
+this is the new modification for the demonstration of merge conflict
