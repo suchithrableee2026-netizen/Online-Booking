@@ -1,1 +1,3 @@
 Order Details
+order name:pizza
+order price:

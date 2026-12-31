@@ -1,3 +1,6 @@
 online booking app
 
-Hotel Name : Ritz Carlton
+
+Hotel name: elements
+hotel location: dvg
+
