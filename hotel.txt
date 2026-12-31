@@ -1,6 +1,10 @@
 online booking app
 
 Hotel name: elements
+<<<<<<< Updated upstream
 hotel location: dvg
+=======
+hotel location:
+>>>>>>> Stashed changes
 
 
